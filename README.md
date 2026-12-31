@@ -15,4 +15,4 @@ ARCANA 用塔罗牌为智能体命名。四种花色对应四个领域，每张�
 
 ## 首个项目
 
-[Page of Swords · 宝剑侍从](https://github.com/SunPlough/page-of-swords) 面向个人网站和小型服务器，计划提供 Web 攻击检测、告警研判和处置建议。其余卡牌暂只确定名称。
+[Page of Swords · 宝剑侍从](https://github.com/SunPlough/page-of-swords) 面向 Windows 和 Linux 服务器，计划提供攻击检测、告警研判和处置建议。其余卡牌暂只确定名称。
